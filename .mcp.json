@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "e2e-qase": {
+      "type": "http",
+      "url": "https://mcp.qase.io/mcp",
+      "headers": {
+        "Token": "${QASE_API_KEY}"
+      }
+    },
+    "e2e-echo-stdio": {
+      "command": "node",
+      "args": [
+        "-e",
+        "echo"
+      ],
+      "env": {
+        "PLAIN_VAR": "literal-value",
+        "QASE_API_KEY": "${QASE_API_KEY}",
+        "UNKNOWN_TOKEN": "${TOTALLY_UNKNOWN_VAR}"
+      }
+    }
+  }
+}
